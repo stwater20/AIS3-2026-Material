@@ -262,7 +262,7 @@ export default function Home() {
         </div>
         <p>Dr. Sheng-Shan Chen · 陳勝舢博士</p>
         <div className="footer-links">
-          <a href="https://sectools.tw/" target="_blank" rel="noreferrer">SecTools.tw ↗</a>
+          <a href="https://sectools.tw/tools" target="_blank" rel="noreferrer">SecTools.tw ↗</a>
           <a href={repositoryUrl} target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>
       </footer>
