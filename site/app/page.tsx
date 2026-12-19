@@ -264,9 +264,9 @@ export default function Home() {
         <div className="footer-links">
           <a href="https://sectools.tw/tools" target="_blank" rel="noreferrer">SecTools.tw ↗</a>
           <a href={repositoryUrl} target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a className="st-coffee" href="https://ko-fi.com/stwater20" target="_blank" rel="noopener noreferrer" title="Ko-fi">
+          <a className="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg>
-            <span>請我喝杯咖啡</span>
+            <span>贊助一杯咖啡</span>
           </a>
         </div>
       </footer>
