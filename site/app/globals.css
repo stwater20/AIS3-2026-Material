@@ -1168,7 +1168,7 @@ footer p { margin: 0; text-align: center; }
   }
 }
 
-/* Buy Me a Coffee */
+/* Ko-fi */
 .st-support { display: flex; justify-content: center; align-items: center; box-sizing: border-box; width: 100%; padding: 16px 12px; }
 a.st-coffee {
   display: inline-flex; align-items: center; justify-content: center;
